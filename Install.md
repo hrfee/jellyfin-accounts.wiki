@@ -12,10 +12,9 @@ hrfee@lab:~/jellyfin-accounts# sudo docker create \
 To build from Dockerfile instead,
 
 ```
-hrfee@lab:~$ mkdir jellyfin-accounts
-hrfee@lab:~$ cd jellyfin-accounts
-hrfee@lab:~/jellyfin-accounts# wget https://raw.githubusercontent.com/hrfee/jellyfin-accounts/master/Dockerfile
-hrfee@lab:~/jellyfin-accounts# sudo docker build -t jellyfin-accounts .
+hrfee@lab:~$ git clone https://github.com/hrfee/jellyfin-accounts-docker.git
+hrfee@lab:~$ cd jellyfin-accounts-docker
+hrfee@lab:~/jellyfin-accounts-docker# sudo docker build -t jellyfin-accounts .
 ```
 **Note**: Sometimes watchdog (used for watching Jellyfin directory) will not work on the directory mounted to `/jf`. This is probably a permissions issue, but a quick (albeit possibly dangerous) fix is to to create the container with `--privileged` as an option.
 
